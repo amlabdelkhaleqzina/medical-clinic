@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>عيادة دكتور</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Dr. El-sayed Gamil's Clinics</h1>
+    <p>نقدم خدمات طبية متقدمة</p>
+</header>
+
+<section class="About">
+    <h2>About our clinics</h2>
+    <p>نقدم خدمات طبية متميزة بأحدث الوسائل للأطفال وحديثي الولادة.</p>
+</section>
+
+<section class="booking">
+    <h2>حجز موعد</h2>
+
+    <form id="bookingForm">
+        <input type="text" name="name" placeholder="اسم المريض" required>
+        <input type="tel" name="phone" placeholder="رقم الهاتف" required>
+        <input type="date" name="date" required>
+        <button type="submit">احجز الآن</button>
+    </form>
+
+    <p id="message"></p>
+</section>
+
+<!-- EmailJS -->
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
